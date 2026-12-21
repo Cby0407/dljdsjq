@@ -1,101 +1,121 @@
 {
-  "updated_at": "2026-12-21 04:45:03",
-  "total_fetched": 29400,
-  "after_prefilter": 29254,
-  "unique_nodes": 14767,
-  "alive_nodes": 8377,
+  "updated_at": "2026-12-21 12:47:02",
+  "total_fetched": 29339,
+  "after_prefilter": 29185,
+  "unique_nodes": 14870,
+  "alive_nodes": 9770,
   "country_stats": {
-    "AE": 99,
-    "AL": 3,
+    "AE": 111,
+    "AL": 4,
     "AM": 5,
     "AQ": 1,
     "AR": 7,
-    "AT": 45,
-    "AU": 30,
+    "AT": 48,
+    "AU": 38,
     "BD": 5,
-    "BE": 73,
-    "BG": 30,
+    "BE": 75,
+    "BG": 51,
     "BR": 16,
-    "BY": 18,
-    "CA": 128,
-    "CH": 125,
+    "BY": 19,
+    "CA": 134,
+    "CH": 135,
     "CL": 3,
     "CLOUDFLARE": 30,
     "CLOUDFRONT": 30,
-    "CN": 6,
+    "CN": 11,
     "CO": 3,
-    "CY": 19,
-    "CZ": 33,
-    "DE": 742,
+    "CY": 20,
+    "CZ": 40,
+    "DE": 893,
     "DK": 8,
     "DO": 1,
-    "EE": 51,
-    "EG": 6,
-    "ES": 81,
+    "EE": 80,
+    "EG": 7,
+    "ES": 85,
     "FASTLY": 30,
-    "FI": 117,
-    "FR": 218,
-    "GB": 396,
+    "FI": 149,
+    "FR": 234,
+    "GB": 471,
     "GH": 1,
-    "GOOGLE": 9,
-    "GR": 10,
-    "HK": 78,
+    "GOOGLE": 18,
+    "GR": 9,
+    "HK": 117,
     "HR": 6,
-    "HU": 10,
-    "ID": 12,
-    "IE": 13,
+    "HU": 12,
+    "ID": 13,
+    "IE": 16,
     "IL": 14,
-    "IN": 19,
-    "IQ": 9,
-    "IR": 132,
-    "IS": 12,
-    "IT": 81,
-    "JP": 191,
+    "IN": 26,
+    "IQ": 12,
+    "IR": 235,
+    "IS": 13,
+    "IT": 90,
+    "JP": 234,
     "KG": 1,
-    "KR": 47,
-    "KZ": 42,
-    "LK": 1,
-    "LT": 16,
-    "LU": 17,
-    "LV": 29,
-    "MD": 24,
+    "KR": 58,
+    "KZ": 45,
+    "LK": 2,
+    "LT": 20,
+    "LU": 18,
+    "LV": 32,
+    "MD": 36,
     "MH": 3,
     "MK": 1,
     "MN": 1,
-    "MX": 18,
-    "MY": 6,
+    "MX": 20,
+    "MY": 7,
     "NG": 3,
-    "NL": 502,
-    "NO": 19,
-    "NP": 3,
+    "NL": 598,
+    "NO": 20,
+    "NP": 4,
     "NZ": 11,
     "PE": 2,
     "PH": 5,
     "PK": 2,
-    "PL": 114,
+    "PL": 162,
     "PT": 4,
-    "RO": 20,
-    "RS": 5,
-    "RU": 642,
+    "RO": 27,
+    "RS": 14,
+    "RU": 904,
     "SA": 2,
-    "SC": 50,
-    "SE": 72,
-    "SG": 186,
+    "SC": 58,
+    "SE": 86,
+    "SG": 189,
     "SI": 6,
-    "SK": 13,
+    "SK": 17,
     "TH": 29,
     "TJ": 9,
     "TM": 8,
-    "TR": 87,
-    "TW": 14,
-    "UA": 57,
-    "US": 1786,
-    "UZ": 3,
-    "VN": 18,
-    "ZA": 10,
-    "XX": 4
+    "TR": 96,
+    "TW": 36,
+    "UA": 64,
+    "US": 1913,
+    "UZ": 6,
+    "VN": 19,
+    "ZA": 15,
+    "XX": 3
   },
   "sources": [
+    {
+      "name": "Epodonios/v2ray-configs",
+      "count": 0,
+      "status": "failed"
+    },
+    {
+      "name": "AutoMergePublicNodes",
+      "count": 383,
+      "status": "ok"
+    },
+    {
+      "name": "MatinGhanbari/v2ray-configs",
+      "count": 3999,
+      "status": "ok"
+    },
+    {
+      "name": "Barabama/v2rayshare",
+      "count": 0,
+      "status": "failed"
+    },
     {
       "name": "mahdibland/V2RayAggregator",
       "count": 200,
@@ -107,22 +127,7 @@
       "status": "failed"
     },
     {
-      "name": "AutoMergePublicNodes",
-      "count": 428,
-      "status": "ok"
-    },
-    {
-      "name": "MatinGhanbari/v2ray-configs",
-      "count": 3999,
-      "status": "ok"
-    },
-    {
-      "name": "barry-far/V2ray-Config",
-      "count": 9175,
-      "status": "ok"
-    },
-    {
-      "name": "Barabama/yudou66",
+      "name": "Barabama/wenode",
       "count": 0,
       "status": "failed"
     },
@@ -132,9 +137,14 @@
       "status": "ok"
     },
     {
-      "name": "ermaozi/get_subscribe",
-      "count": 471,
+      "name": "barry-far/V2ray-Config",
+      "count": 9102,
       "status": "ok"
+    },
+    {
+      "name": "Barabama/yudou66",
+      "count": 0,
+      "status": "failed"
     },
     {
       "name": "mfuu/v2ray",
@@ -142,28 +152,8 @@
       "status": "failed"
     },
     {
-      "name": "Epodonios/v2ray-configs",
-      "count": 0,
-      "status": "failed"
-    },
-    {
-      "name": "Barabama/v2rayshare",
-      "count": 0,
-      "status": "failed"
-    },
-    {
-      "name": "proxypool/clash-meta",
-      "count": 0,
-      "status": "failed"
-    },
-    {
-      "name": "Barabama/wenode",
-      "count": 0,
-      "status": "failed"
-    },
-    {
-      "name": "Pawdroid/sub",
-      "count": 20,
+      "name": "ermaozi/get_subscribe",
+      "count": 500,
       "status": "ok"
     },
     {
@@ -172,8 +162,23 @@
       "status": "ok"
     },
     {
+      "name": "Pawdroid/sub",
+      "count": 3,
+      "status": "ok"
+    },
+    {
+      "name": "proxypool/clash-meta",
+      "count": 0,
+      "status": "failed"
+    },
+    {
       "name": "xyfqzy/free-nodes",
       "count": 0,
+      "status": "ok"
+    },
+    {
+      "name": "clashfree/daily",
+      "count": 1,
       "status": "ok"
     },
     {
@@ -183,17 +188,12 @@
     },
     {
       "name": "proxypool/clash-meta-2",
-      "count": 61,
-      "status": "ok"
-    },
-    {
-      "name": "clashfree/daily",
-      "count": 1,
+      "count": 59,
       "status": "ok"
     },
     {
       "name": "cxddgtb/cxddzy",
-      "count": 14298,
+      "count": 14345,
       "status": "ok"
     }
   ]
